@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logoster | Login</title>
+
+    <link rel="icon" href="images/Picsart_23-12-12_21-10-40-660.png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!--Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      .login {
+        font-family: "Poppins", sans-serif;
+        background: linear-gradient(
+          rgba(86, 85, 85, 0.4),
+          rgba(86, 86, 86, 0.4)
+        );
+        min-height: 92vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .login-card {
+        background: rgba(255, 255, 255, 0.95);
+        color: #5b5b5b;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        padding: 40px 30px;
+        width: 100%;
+        max-width: 400px;
+      }
+
+      .btn-login {
+        background: #3a7bd5;
+        border: none;
+      }
+      .btn-login:hover {
+        background: #2f67b3;
+      }
+      .logo-img {
+        height: 60px;
+        width: 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-light shadow-sm">
+      <div
+        class="container-fluid d-flex align-items-center justify-content-between px-3"
+      >
+        <!-- Logo -->
+        <a href="index.html">
+          <img
+            src="images/Picsart_23-12-12_21-10-40-660.png"
+            alt="Logo of the Website"
+            class="logo"
+          />
+        </a>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-md p-0">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link" href="index.html"
+                  >Homepage<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link active" href="#"
+                  >Login<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about-us.html"
+                  >About<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"
+                  >Guide<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"
+                  >Feedback<span class="space-n-line">&nbsp;&nbsp; </span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Search -->
+        <input
+          type="search"
+          class="search-bar form-control form-control-sm d-none d-md-block"
+          placeholder="Search"
+        />
+      </div>
+    </header>
+
+    <div class="login">
+      <div class="login-card text-center">
+        <!-- Logo -->
+        <img
+          src="images/Picsart_23-12-12_21-10-40-660.png"
+          class="logo-img mb-3"
+          alt="Logoster Logo"
+        />
+        <h3 class="mb-4 fw-bold">Log in to Logoster</h3>
+
+        <!-- Login Form -->
+        <form>
+          <div class="mb-3 text-start">
+            <label for="email" class="form-label fw-semibold"
+              >Email address</label
+            >
+            <input
+              type="email"
+              class="form-control"
+              id="email"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="mb-3 text-start">
+            <label for="password" class="form-label fw-semibold"
+              >Password</label
+            >
+            <input
+              type="password"
+              class="form-control"
+              id="password"
+              placeholder="Enter password"
+              required
+            />
+          </div>
+
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                value=""
+                id="rememberMe"
+              />
+              <label class="form-check-label" for="rememberMe">
+                Remember me
+              </label>
+            </div>
+            <a href="#" class="small text-decoration-none">Forgot password?</a>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-login w-100 text-white fw-semibold"
+          >
+            Login
+          </button>
+        </form>
+
+        <p class="mt-4 mb-0 small">
+          Don’t have an account?
+          <a href="#" class="text-decoration-none text-primary fw-semibold"
+            >Sign Up</a
+          >
+        </p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-3">
+      <p class="mb-0">&copy; 2025 Logoster | All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>

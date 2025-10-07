@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logoster - Logo Authenticity Checker</title>
+
+    <link rel="icon" href="images/Picsart_23-12-12_21-10-40-660.png" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <link href="style.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="bg-light shadow-sm">
+      <div
+        class="container-fluid d-flex align-items-center justify-content-between px-3"
+      >
+        <!-- Logo -->
+        <a href="index.html">
+          <img
+            src="images/Picsart_23-12-12_21-10-40-660.png"
+            alt="Logo of the Website"
+            class="logo"
+          />
+        </a>
+
+        <!-- Navbar -->
+        <nav class="navbar navbar-expand-md p-0">
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNav"
+            aria-controls="mainNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="mainNav"
+          >
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" href="#"
+                  >Homepage<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="login.html"
+                  >Login<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about-us.html"
+                  >About<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"
+                  >Guide<span class="space-n-line"
+                    >&nbsp;&nbsp;&VerticalLine;
+                  </span></a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#"
+                  >Feedback<span class="space-n-line">&nbsp;&nbsp; </span></a
+                >
+              </li>
+            </ul>
+          </div>
+        </nav>
+
+        <!-- Search -->
+        <input
+          type="search"
+          class="search-bar form-control form-control-sm d-none d-md-block"
+          placeholder="Search"
+        />
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section
+      id="hero"
+      class="hero text-center text-light d-flex align-items-center"
+    >
+      <div class="container">
+        <h1 class="fw-bold">
+          We Help You Check the Originality of Your Products
+        </h1>
+        <p class="lead mt-3">
+          Upload your logo & verify if it's genuine in just a few clicks.
+        </p>
+        <a href="#upload" class="btn btn-primary btn-lg mt-4">Check Now</a>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5">
+      <div class="container">
+        <h2 class="text-center mb-4">What We Do?</h2>
+        <p class="text-center">
+          The "Logoster" project uses AI to detect counterfeit logos. Upload a
+          logo, and our system instantly verifies its authenticity, helping
+          brands and users protect originality.
+        </p>
+      </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brand-logos" class="py-5 bg-light">
+      <div class="container text-center">
+        <h2 class="mb-5 text-secondary">Some Famous Brands</h2>
+        <div class="row justify-content-center">
+          <div class="col-4 col-md-2">
+            <img src="images/adidas.png" class="brand-logo img-fluid mb-3" />
+          </div>
+          <div class="col-4 col-md-2">
+            <img src="images/gucci.png" class="brand-logo img-fluid mb-3" />
+          </div>
+          <div class="col-4 col-md-2">
+            <img src="images/puma.png" class="brand-logo img-fluid mb-3" />
+          </div>
+          <div class="col-4 col-md-2">
+            <img src="images/jordan.png" class="brand-logo img-fluid mb-3" />
+          </div>
+          <div class="col-4 col-md-2">
+            <img src="images/levis.png" class="brand-logo img-fluid mb-3" />
+          </div>
+          <div class="col-4 col-md-2">
+            <img src="images/nike.png" class="brand-logo img-fluid mb-3" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section id="upload" class="py-5 text-center">
+      <div class="container">
+        <h2 class="mb-4">Is Your Brand Genuine? Wanna Check!</h2>
+        <form>
+          <div class="mb-3">
+            <input
+              class="form-control form-control-lg"
+              type="file"
+              id="formFile"
+            />
+          </div>
+          <button type="submit" class="btn btn-success btn-lg">
+            Upload & Check
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light text-center py-3">
+      <p class="mb-0">&copy; 2025 Logoster | All Rights Reserved</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
